@@ -21,3 +21,17 @@
 
 ## 使用
 模板按 CC BY-SA 4.0 共享，引用请保留来源链接。平台规则以各平台官方最新公告为准。
+
+
+---
+
+## Other projects
+
+A few tools and resources I maintain, in case they're useful:
+
+- **[AIJP Jobs](https://www.aijpjobs.com)** — free AI tools for job hunting in Japan (mock interviews, resume & ID-photo tools), EN/JA.
+- **[BaZi Oracle](https://bookbazi.com)** — a multilingual BaZi (Four Pillars of Destiny) chart calculator.
+- **[FlowCrate](https://crateflows.com)** — importable n8n workflow blueprints and AI agent skill packs.
+- **[FolioLocal](https://www.foliolocal.com)** — browser-based multi-language invoice / receipt / packing-list templates.
+
+Write-ups: [dev.to/@lijing8lgtm](https://dev.to/lijing8lgtm).
